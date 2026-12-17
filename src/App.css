@@ -557,28 +557,6 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
 
 /************ Projects Css ************/
 
-.project {
-    padding: 80px 0;
-    position: relative;
-    background-color: black;
-}
-
-.project h2 {
-    font-size: 45px;
-    font-weight: 700;
-    text-align: center;
-}
-
-.project p {
-    color: #B8B8B8;
-    font-size: 18px;
-    letter-spacing: 0.8px;
-    line-height: 1.5em;
-    margin: 14px auto 30px auto;
-    text-align: center;
-    width: 56%;
-}
-
 .project .nav.nav-pills {
     width: 72%;
     margin: 0 auto;
@@ -982,69 +960,6 @@ nav.navbar .navbar-toggler[aria-expanded="true"] .navbar-toggler-icon {
     object-fit: contain;
     /* Ensures the logo maintains its aspect ratio */
 }
-
-.chat-box {
-    background: #111;
-    border-radius: 10px;
-    padding: 20px;
-    min-height: 200px;
-    display: flex;
-    flex-direction: column;
-}
-
-.chat-messages {
-    overflow-y: auto;
-    flex: 1;
-    margin-bottom: 10px;
-    scroll-behavior: smooth;
-}
-
-.chat-message {
-    display: flex;
-    margin-bottom: 10px;
-}
-
-.chat-message.user {
-    justify-content: flex-end;
-}
-
-.chat-message.bot {
-    justify-content: flex-start;
-}
-
-.chat-bubble {
-    padding: 10px 15px;
-    border-radius: 15px;
-    max-width: 70%;
-    color: #fff;
-    background: linear-gradient(5.91deg, #AA367C 0%, #4A2FBD 100%);
-}
-
-.chat-input {
-    display: flex;
-    margin-top: 10px;
-}
-
-.chat-input input {
-    flex: 1;
-    padding: 10px;
-    border-radius: 5px;
-    border: none;
-    outline: none;
-    background: #222;
-    color: #fff;
-}
-
-.chat-input button {
-    margin-left: 10px;
-    padding: 10px 15px;
-    border-radius: 5px;
-    background: linear-gradient(5.91deg, #AA367C 0%, #4A2FBD 100%);
-    color: #fff;
-    border: none;
-    cursor: pointer;
-}
-
 
 /* Wrapper Section */
 

@@ -49,13 +49,6 @@ export const NavBar = () => {
               Solutions
             </Nav.Link>
             <Nav.Link
-              href="#chat"
-              className={activeLink === "projects" ? "active navbar-link" : "navbar-link"}
-              onClick={() => onUpdateActiveLink("projects")}
-            >
-              BotChat
-            </Nav.Link>
-            <Nav.Link
               href="#presentations"
               className={activeLink === "presentations" ? "active navbar-link" : "navbar-link"}
               onClick={() => onUpdateActiveLink("presentations")}
